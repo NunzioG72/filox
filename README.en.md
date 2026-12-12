@@ -23,7 +23,8 @@ Filox lets you manage the files and folders of your server from the browser, lik
 7. [Configuration](#configuration)
 8. [Updating and uninstalling](#updating-and-uninstalling)
 9. [FAQ](#faq)
-10. [Author, license and credits](#author-license-and-credits)
+10. [Support Filox](#support-filox)
+11. [Author, license and credits](#author-license-and-credits)
 
 ---
 
@@ -375,6 +376,18 @@ While the editor is open, Filox keeps the session alive. If it still expires (e.
 
 **Can I use it on shared hosting?**
 Yes, if the hosting offers PHP 8.1+ with the zip extension. It will work with the user and the limits that the hosting assigns to PHP.
+
+---
+
+## Support Filox
+
+Filox is free and will stay free. If you find it useful and want to support its development, you can donate in the way you prefer:
+
+- **GitHub Sponsors:** [github.com/sponsors/NunzioG72](https://github.com/sponsors/NunzioG72)
+- **Ko-fi:** [ko-fi.com/nunziog72](https://ko-fi.com/nunziog72)
+- **PayPal:** [paypal.me/NunzioG72](https://paypal.me/NunzioG72)
+
+Every contribution helps me spend time on fixes and new features. You can also help without spending anything: star the project ⭐, report problems or ideas in [Issues](../../issues), and tell people who might need it.
 
 ---
 

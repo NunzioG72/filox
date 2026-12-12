@@ -23,7 +23,8 @@ Filox ti permette di gestire file e cartelle del server dal browser, come il Fil
 7. [Configurazione](#configurazione)
 8. [Aggiornamento e disinstallazione](#aggiornamento-e-disinstallazione)
 9. [Domande frequenti](#domande-frequenti)
-10. [Autore, licenza e crediti](#autore-licenza-e-crediti)
+10. [Sostieni Filox](#sostieni-filox)
+11. [Autore, licenza e crediti](#autore-licenza-e-crediti)
 
 ---
 
@@ -375,6 +376,18 @@ Finché l'editor è aperto, Filox mantiene attiva la sessione. Se scade comunque
 
 **Posso usarlo su un hosting condiviso?**
 Sì, se l'hosting offre PHP 8.1+ con l'estensione zip. Lavorerà con l'utente e i limiti che l'hosting assegna a PHP.
+
+---
+
+## Sostieni Filox
+
+Filox è gratuito e lo resterà. Se ti è utile e vuoi contribuire al suo sviluppo, puoi fare una donazione nel modo che preferisci:
+
+- **GitHub Sponsors:** [github.com/sponsors/NunzioG72](https://github.com/sponsors/NunzioG72)
+- **Ko-fi:** [ko-fi.com/nunziog72](https://ko-fi.com/nunziog72)
+- **PayPal:** [paypal.me/NunzioG72](https://paypal.me/NunzioG72)
+
+Ogni contributo mi aiuta a dedicare tempo a correzioni e nuove funzioni. Puoi aiutare anche senza spendere: metti una ⭐ al progetto, segnala problemi o idee nelle [Issues](../../issues) e fallo conoscere a chi potrebbe servire.
 
 ---
 
