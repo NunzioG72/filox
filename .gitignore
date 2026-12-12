@@ -1,0 +1,4 @@
+# Configurazione e stato locali di Filox: contengono gli hash delle password.
+# Local Filox configuration and state: they contain password hashes.
+fm-config.php
+fm-state.php
